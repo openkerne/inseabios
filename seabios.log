@@ -1,0 +1,765 @@
+SeaBIOS (version rel-1.17.0-11-g41514a7a-dirty-20260618_043209-infastracture)
+BUILD: gcc: (GCC) 16.1.1 20260430 binutils: (GNU Binutils) 2.46.0
+No Xen hypervisor found.
+enabling shadow ram
+Running on QEMU (i440fx)
+physbits: signature="AuthenticAMD", pae=yes, lm=yes, phys-bits=40, valid=yes
+cpuid 0x40000000: eax 40000001, signature 'TCGTCGTCGTCG'
+Found QEMU fw_cfg
+QEMU fw_cfg DMA interface supported
+Add to e820 map: fd00000000 300000000 2
+qemu/e820: addr 0x000000fd00000000 len 0x0000000300000000 [reserved]
+Add to e820 map: 00000000 08000000 1
+qemu/e820: addr 0x0000000000000000 len 0x0000000008000000 [RAM]
+qemu/e820: RamSize: 0x08000000
+qemu/e820: RamSizeOver4G: 0x0000000000000000
+Add to e820 map: fffc0000 00040000 2
+malloc preinit
+Add to e820 map: 000a0000 00050000 -1
+Add to e820 map: 000f0000 00010000 2
+Add to e820 map: 07000000 01000000 2
+phys_alloc zone=0x000e9758 size=77120 align=20 ret=6fed220 (detail=0x06fed1f0)
+Relocating init from 0x000d6b00 to 0x06fed220 (size 77120)
+malloc init
+phys_alloc zone=0x06fffe78 size=148 align=10 ret=6fed0f0 (detail=0x06fed0c0)
+Add romfile: etc/show-boot-menu (size=2)
+phys_alloc zone=0x06fffe78 size=148 align=10 ret=6fed020 (detail=0x06fecff0)
+Add romfile: etc/irq0-override (size=1)
+phys_alloc zone=0x06fffe78 size=148 align=10 ret=6fecf50 (detail=0x06fecf20)
+Add romfile: etc/max-cpus (size=2)
+phys_alloc zone=0x06fffe78 size=148 align=10 ret=6fece80 (detail=0x06fece50)
+Add romfile: etc/numa-cpu-map (size=8)
+phys_alloc zone=0x06fffe78 size=148 align=10 ret=6fecdb0 (detail=0x06fecd80)
+Add romfile: etc/numa-nodes (size=0)
+phys_alloc zone=0x06fffe78 size=148 align=10 ret=6fecce0 (detail=0x06feccb0)
+Add romfile: bios-geometry (size=0)
+phys_alloc zone=0x06fffe78 size=148 align=10 ret=6fecc10 (detail=0x06fecbe0)
+Add romfile: bootorder (size=0)
+phys_alloc zone=0x06fffe78 size=148 align=10 ret=6fecb40 (detail=0x06fecb10)
+Add romfile: etc/acpi/rsdp (size=20)
+phys_alloc zone=0x06fffe78 size=148 align=10 ret=6feca70 (detail=0x06feca40)
+Add romfile: etc/acpi/tables (size=131072)
+phys_alloc zone=0x06fffe78 size=148 align=10 ret=6fec9a0 (detail=0x06fec970)
+Add romfile: etc/boot-fail-wait (size=4)
+phys_alloc zone=0x06fffe78 size=148 align=10 ret=6fec8d0 (detail=0x06fec8a0)
+Add romfile: etc/e820 (size=40)
+phys_alloc zone=0x06fffe78 size=148 align=10 ret=6fec800 (detail=0x06fec7d0)
+Add romfile: etc/smbios/smbios-anchor (size=31)
+phys_alloc zone=0x06fffe78 size=148 align=10 ret=6fec730 (detail=0x06fec700)
+Add romfile: etc/smbios/smbios-tables (size=324)
+phys_alloc zone=0x06fffe78 size=148 align=10 ret=6fec660 (detail=0x06fec630)
+Add romfile: etc/system-states (size=6)
+phys_alloc zone=0x06fffe78 size=148 align=10 ret=6fec590 (detail=0x06fec560)
+Add romfile: etc/table-loader (size=4096)
+phys_alloc zone=0x06fffe78 size=148 align=10 ret=6fec4c0 (detail=0x06fec490)
+Add romfile: etc/tpm/log (size=0)
+phys_alloc zone=0x06fffe78 size=148 align=10 ret=6fec3f0 (detail=0x06fec3c0)
+Add romfile: genroms/kvmvapic.bin (size=9216)
+Moving pm_base to 0x600
+init ivt
+init bda
+Add to e820 map: 0009fc00 00000400 2
+init bios32
+init PMM
+init PNPBIOS table
+init keyboard
+init mouse
+init pic
+math cp init
+pci setup
+=== PCI bus & bridge init ===
+PCI: pci_bios_init_bus_rec bus = 0x0
+=== PCI device probing ===
+PCI probe
+phys_alloc zone=0x06fffe78 size=32 align=10 ret=6fec3a0 (detail=0x06fec370)
+PCI device 00:00.0 (vd=8086:1237 c=0600)
+phys_alloc zone=0x06fffe78 size=32 align=10 ret=6fec350 (detail=0x06fec320)
+PCI device 00:01.0 (vd=8086:7000 c=0601)
+phys_alloc zone=0x06fffe78 size=32 align=10 ret=6fec300 (detail=0x06fec2d0)
+PCI device 00:01.1 (vd=8086:7010 c=0101)
+phys_alloc zone=0x06fffe78 size=32 align=10 ret=6fec2b0 (detail=0x06fec280)
+PCI device 00:01.3 (vd=8086:7113 c=0680)
+phys_alloc zone=0x06fffe78 size=32 align=10 ret=6fec260 (detail=0x06fec230)
+PCI device 00:02.0 (vd=1234:1111 c=0300)
+phys_alloc zone=0x06fffe78 size=32 align=10 ret=6fec210 (detail=0x06fec1e0)
+PCI device 00:03.0 (vd=8086:100e c=0200)
+Found 6 PCI devices (max PCI bus is 00)
+=== PCI new allocation pass #1 ===
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6fec1b0 (detail=0x06fec180)
+PCI: check devices
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6fec150 (detail=0x06fec120)
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6fec0f0 (detail=0x06fec0c0)
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6fec090 (detail=0x06fec060)
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6fec030 (detail=0x06fec000)
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6febfd0 (detail=0x06febfa0)
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6febf70 (detail=0x06febf40)
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6febf10 (detail=0x06febee0)
+=== PCI new allocation pass #2 ===
+PCI: IO: c000 - c04f
+PCI: 32: 0000000080000000 - 00000000fec00000
+PCI: map device bdf=00:03.0  bar 1, addr 0000c000, size 00000040 [io]
+phys_free 6febf70 (detail=0x06febf40)
+PCI: map device bdf=00:01.1  bar 4, addr 0000c040, size 00000010 [io]
+phys_free 6fec150 (detail=0x06fec120)
+PCI: map device bdf=00:03.0  bar 6, addr feb80000, size 00040000 [mem]
+phys_free 6febf10 (detail=0x06febee0)
+PCI: map device bdf=00:03.0  bar 0, addr febc0000, size 00020000 [mem]
+phys_free 6febfd0 (detail=0x06febfa0)
+PCI: map device bdf=00:02.0  bar 6, addr febe0000, size 00010000 [mem]
+phys_free 6fec030 (detail=0x06fec000)
+PCI: map device bdf=00:02.0  bar 2, addr febf0000, size 00001000 [mem]
+phys_free 6fec090 (detail=0x06fec060)
+PCI: map device bdf=00:02.0  bar 0, addr fd000000, size 01000000 [prefmem]
+phys_free 6fec0f0 (detail=0x06fec0c0)
+PCI: init bdf=00:00.0 id=8086:1237
+PCI: init bdf=00:01.0 id=8086:7000
+PIIX3/PIIX4 init: elcr=00 0c
+PCI: init bdf=00:01.1 id=8086:7010
+PCI: init bdf=00:01.3 id=8086:7113
+Using pmtimer, ioport 0x608
+PCI: init bdf=00:02.0 id=1234:1111
+PCI: init bdf=00:03.0 id=8086:100e
+phys_free 6fec1b0 (detail=0x06fec180)
+PCI: Using 00:02.0 for primary VGA
+init smm
+init mtrr
+Found 1 cpu(s) max supported 1 cpu(s)
+init PIR table
+phys_alloc zone=0x06fffe80 size=128 align=10 ret=f4e00 (detail=0x06fec1b0)
+Copying PIR from 0x06fffd40 to 0x000f4e00
+init MPTable
+phys_alloc zone=0x06fffe78 size=32768 align=10 ret=6fe41b0 (detail=0x06fe4180)
+phys_alloc zone=0x06fffe80 size=224 align=10 ret=f4d20 (detail=0x06fe4150)
+Copying MPTABLE from 0x00006db0/6fe41b0 to 0x000f4d20
+phys_free 6fe41b0 (detail=0x06fe4180)
+phys_alloc zone=0x06fffe78 size=324 align=10 ret=6fec060 (detail=0x06fec030)
+phys_alloc zone=0x06fffe80 size=428 align=10 ret=f4b70 (detail=0x06fec000)
+phys_free 6fec060 (detail=0x06fec030)
+phys_alloc zone=0x06fffe80 size=31 align=10 ret=f4b50 (detail=0x06fec180)
+Copying SMBIOS from 0x00006db0 to 0x000f4b50
+load ACPI tables
+phys_alloc zone=0x06fffe78 size=4097 align=10 ret=6feaff0 (detail=0x06fec150)
+Copying romfile 'etc/table-loader' (len 4096)
+phys_alloc zone=0x06fffe78 size=260 align=10 ret=6fec040 (detail=0x06feafc0)
+phys_alloc zone=0x06fffe80 size=20 align=10 ret=f4b30 (detail=0x06feaf90)
+phys_alloc zone=0x06fffe84 size=131072 align=40 ret=7fe0000 (detail=0x06feaf60)
+phys_free 6fec040 (detail=0x06feafc0)
+phys_free 6feaff0 (detail=0x06fec150)
+rsdp=0x000f4b30
+rsdt=0x07fe2328
+xsdt=0x00000000
+table(50434146)=0x07fe21dc (via rsdt)
+ACPI: parse DSDT at 0x07fe0040 (len 8604)
+parse_namestring: 1 scope '\'
+parse_namestring: 2 op region 'DBG'
+parse_termarg_int: 0x402
+parse_termarg_int: 0x1
+parse_namestring: 2 op 5b81 'DBG'
+parse_namestring: 2 op 14 'DBUG'
+parse_namestring: 1 scope '_SB'
+parse_namestring: 2 device 'PCI0'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6fec150 (detail=0x06fec120)
+parse_namestring: 3 name '_HID'
+parse_namestring: 3 name '_UID'
+parse_namestring: 3 op 14 'EDSM'
+parse_namestring: 1 scope '_SB.PCI0'
+parse_namestring: 2 op region 'PCST'
+parse_termarg_int: 0xae00
+parse_termarg_int: 0x8
+parse_namestring: 2 op 5b81 'PCST'
+parse_namestring: 2 op region 'SEJ'
+parse_termarg_int: 0xae08
+parse_termarg_int: 0x4
+parse_namestring: 2 op 5b81 'SEJ'
+parse_namestring: 2 op region 'BNMR'
+parse_termarg_int: 0xae10
+parse_termarg_int: 0x8
+parse_namestring: 2 op 5b81 'BNMR'
+parse_namestring: 2 mutex 'BLCK'
+parse_namestring: 2 op 14 'PCEJ'
+parse_namestring: 2 op 14 'AIDX'
+parse_namestring: 2 op 14 'PDSM'
+parse_namestring: 1 scope '_SB'
+parse_namestring: 2 scope 'PCI0'
+parse_namestring: 3 op 14 '_PRT'
+parse_namestring: 2 op 14 'IQST'
+parse_namestring: 2 op 14 'IQCR'
+parse_namestring: 2 device 'LNKA'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6fec0f0 (detail=0x06fec0c0)
+parse_namestring: 3 name '_HID'
+parse_namestring: 3 name '_UID'
+parse_namestring: 3 name '_PRS'
+parse_termarg_int: 0x13
+parse_namestring: 3 op 14 '_STA'
+parse_namestring: 3 op 14 '_DIS'
+parse_namestring: 3 op 14 '_CRS'
+parse_namestring: 3 op 14 '_SRS'
+parse_namestring: 2 device 'LNKB'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6fec090 (detail=0x06fec060)
+parse_namestring: 3 name '_HID'
+parse_namestring: 3 name '_UID'
+parse_namestring: 3 name '_PRS'
+parse_termarg_int: 0x13
+parse_namestring: 3 op 14 '_STA'
+parse_namestring: 3 op 14 '_DIS'
+parse_namestring: 3 op 14 '_CRS'
+parse_namestring: 3 op 14 '_SRS'
+parse_namestring: 2 device 'LNKC'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6fec030 (detail=0x06febfd0)
+parse_namestring: 3 name '_HID'
+parse_namestring: 3 name '_UID'
+parse_namestring: 3 name '_PRS'
+parse_termarg_int: 0x13
+parse_namestring: 3 op 14 '_STA'
+parse_namestring: 3 op 14 '_DIS'
+parse_namestring: 3 op 14 '_CRS'
+parse_namestring: 3 op 14 '_SRS'
+parse_namestring: 2 device 'LNKD'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6febfa0 (detail=0x06febf70)
+parse_namestring: 3 name '_HID'
+parse_namestring: 3 name '_UID'
+parse_namestring: 3 name '_PRS'
+parse_termarg_int: 0x13
+parse_namestring: 3 op 14 '_STA'
+parse_namestring: 3 op 14 '_DIS'
+parse_namestring: 3 op 14 '_CRS'
+parse_namestring: 3 op 14 '_SRS'
+parse_namestring: 2 device 'LNKS'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6febf40 (detail=0x06febf10)
+parse_namestring: 3 name '_HID'
+parse_namestring: 3 name '_UID'
+parse_namestring: 3 name '_PRS'
+parse_termarg_int: 0xb
+parse_namestring: 3 op 14 '_STA'
+parse_namestring: 3 op 14 '_DIS'
+parse_namestring: 3 op 14 '_CRS'
+parse_namestring: 3 op 14 '_SRS'
+parse_namestring: 1 scope '_SB'
+parse_namestring: 2 device 'HPET'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6febee0 (detail=0x06febeb0)
+parse_namestring: 3 name '_HID'
+parse_namestring: 3 name '_UID'
+parse_namestring: 3 op region 'HPTM'
+parse_termarg_int: 0xfed00000
+parse_termarg_int: 0x400
+parse_namestring: 3 op 5b81 'HPTM'
+parse_namestring: 3 op 14 '_STA'
+parse_namestring: 3 name '_CRS'
+parse_termarg_int: 0xe
+parse_namestring: 1 scope '_GPE'
+parse_namestring: 2 name '_HID'
+parse_namestring: 1 scope '_SB'
+parse_namestring: 2 device '\_SB.PCI0.PRES'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6febe80 (detail=0x06febe50)
+parse_namestring: 3 name '_HID'
+parse_namestring: 3 name '_UID'
+parse_namestring: 3 mutex 'CPLK'
+parse_namestring: 3 name '_CRS'
+parse_termarg_int: 0xa
+parse_namestring: 3 op region 'PRST'
+parse_termarg_int: 0xaf00
+parse_termarg_int: 0xc
+parse_namestring: 3 op 5b81 'PRST'
+parse_namestring: 3 op 5b81 'PRST'
+parse_namestring: 2 device '\_SB.CPUS'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6febe20 (detail=0x06febdf0)
+parse_namestring: 3 name '_HID'
+parse_namestring: 3 name '_CID'
+parse_namestring: 3 op 14 'CTFY'
+parse_namestring: 3 op 14 'CSTA'
+parse_namestring: 3 op 14 'CEJ0'
+parse_namestring: 3 op 14 'CSCN'
+parse_namestring: 3 op 14 'COST'
+parse_namestring: 3 op 5b83 'C000'
+parse_namestring: 1 op 14 '\_GPE._E02'
+parse_namestring: 1 scope '\_SB.PCI0'
+parse_namestring: 2 name '_CRS'
+parse_termarg_int: 0x9c
+parse_namestring: 2 device 'GPE0'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6febdc0 (detail=0x06febd90)
+parse_namestring: 3 name '_HID'
+parse_namestring: 3 name '_UID'
+parse_namestring: 3 name '_STA'
+parse_namestring: 3 name '_CRS'
+parse_termarg_int: 0xa
+parse_namestring: 2 device 'PHPR'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6febd60 (detail=0x06febd30)
+parse_namestring: 3 name '_HID'
+parse_namestring: 3 name '_UID'
+parse_namestring: 3 name '_STA'
+parse_namestring: 3 name '_CRS'
+parse_termarg_int: 0xa
+parse_namestring: 1 scope '\'
+parse_namestring: 2 name '_S3'
+parse_pkg_skip: op 12 (6)
+parse_namestring: 2 name '_S4'
+parse_pkg_skip: op 12 (8)
+parse_namestring: 2 name '_S5'
+parse_pkg_skip: op 12 (6)
+parse_namestring: 1 scope '\_SB.PCI0'
+parse_namestring: 2 device 'FWCF'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6febd00 (detail=0x06febcd0)
+parse_namestring: 3 name '_HID'
+parse_namestring: 3 name '_STA'
+parse_namestring: 3 name '_CRS'
+parse_termarg_int: 0xa
+parse_namestring: 1 scope '\\SB'
+parse_namestring: 2 scope 'PCI0'
+parse_namestring: 3 device 'S00'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6febca0 (detail=0x06febc70)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 3 device 'S08'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6febc40 (detail=0x06febc10)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 4 op region 'P40C'
+parse_termarg_int: 0x60
+parse_termarg_int: 0x4
+parse_namestring: 4 scope '\\SB'
+parse_namestring: 5 op 5b81 'PCI0.S08.P40C'
+parse_namestring: 4 device 'KBD'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6febbe0 (detail=0x06febbb0)
+parse_namestring: 5 name '_HID'
+parse_namestring: 5 name '_STA'
+parse_namestring: 5 name '_CRS'
+parse_termarg_int: 0x15
+parse_namestring: 4 device 'MOU'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6febb80 (detail=0x06febb50)
+parse_namestring: 5 name '_HID'
+parse_namestring: 5 name '_STA'
+parse_namestring: 5 name '_CRS'
+parse_termarg_int: 0x5
+parse_namestring: 4 device 'FDC0'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6febb20 (detail=0x06febaf0)
+parse_namestring: 5 name '_HID'
+parse_namestring: 5 name '_CRS'
+parse_termarg_int: 0x18
+parse_namestring: 5 device 'FLPA'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6febac0 (detail=0x06feba90)
+parse_namestring: 6 name '_ADR'
+parse_namestring: 6 name '_FDI'
+parse_pkg_skip: op 12 (32)
+parse_namestring: 5 name '_FDE'
+parse_termarg_int: 0x14
+parse_namestring: 4 device 'LPT1'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feba60 (detail=0x06feba30)
+parse_namestring: 5 name '_HID'
+parse_namestring: 5 name '_UID'
+parse_namestring: 5 name '_STA'
+parse_namestring: 5 name '_CRS'
+parse_termarg_int: 0xd
+parse_namestring: 4 device 'COM1'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feba00 (detail=0x06feb9d0)
+parse_namestring: 5 name '_HID'
+parse_namestring: 5 name '_UID'
+parse_namestring: 5 name '_STA'
+parse_namestring: 5 name '_CRS'
+parse_termarg_int: 0xd
+parse_namestring: 4 device 'RTC'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feb9a0 (detail=0x06feb970)
+parse_namestring: 5 name '_HID'
+parse_namestring: 5 name '_CRS'
+parse_termarg_int: 0xd
+parse_namestring: 3 device 'S09'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feb940 (detail=0x06feb910)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 3 device 'S0B'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feb8e0 (detail=0x06feb8b0)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 3 device 'S10'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feb880 (detail=0x06feb850)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 4 op 14 '_S1D'
+parse_namestring: 4 op 14 '_S2D'
+parse_namestring: 4 op 14 '_S3D'
+parse_namestring: 3 device 'S18'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feb820 (detail=0x06feb7f0)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 3 name 'BSEL'
+parse_namestring: 3 scope 'S18'
+parse_namestring: 4 name 'ASUN'
+parse_namestring: 4 op 14 '_DSM'
+parse_namestring: 4 name '_SUN'
+parse_namestring: 4 op 14 '_EJ0'
+parse_namestring: 3 device 'S20'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feb7c0 (detail=0x06feb790)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 4 name 'ASUN'
+parse_namestring: 4 op 14 '_DSM'
+parse_namestring: 4 name '_SUN'
+parse_namestring: 4 op 14 '_EJ0'
+parse_namestring: 3 device 'S28'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feb760 (detail=0x06feb730)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 4 name 'ASUN'
+parse_namestring: 4 op 14 '_DSM'
+parse_namestring: 4 name '_SUN'
+parse_namestring: 4 op 14 '_EJ0'
+parse_namestring: 3 device 'S30'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feb700 (detail=0x06feb6d0)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 4 name 'ASUN'
+parse_namestring: 4 op 14 '_DSM'
+parse_namestring: 4 name '_SUN'
+parse_namestring: 4 op 14 '_EJ0'
+parse_namestring: 3 device 'S38'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feb6a0 (detail=0x06feb670)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 4 name 'ASUN'
+parse_namestring: 4 op 14 '_DSM'
+parse_namestring: 4 name '_SUN'
+parse_namestring: 4 op 14 '_EJ0'
+parse_namestring: 3 device 'S40'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feb640 (detail=0x06feb610)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 4 name 'ASUN'
+parse_namestring: 4 op 14 '_DSM'
+parse_namestring: 4 name '_SUN'
+parse_namestring: 4 op 14 '_EJ0'
+parse_namestring: 3 device 'S48'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feb5e0 (detail=0x06feb5b0)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 4 name 'ASUN'
+parse_namestring: 4 op 14 '_DSM'
+parse_namestring: 4 name '_SUN'
+parse_namestring: 4 op 14 '_EJ0'
+parse_namestring: 3 device 'S50'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feb580 (detail=0x06feb550)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 4 name 'ASUN'
+parse_namestring: 4 op 14 '_DSM'
+parse_namestring: 4 name '_SUN'
+parse_namestring: 4 op 14 '_EJ0'
+parse_namestring: 3 device 'S58'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feb520 (detail=0x06feb4f0)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 4 name 'ASUN'
+parse_namestring: 4 op 14 '_DSM'
+parse_namestring: 4 name '_SUN'
+parse_namestring: 4 op 14 '_EJ0'
+parse_namestring: 3 device 'S60'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feb4c0 (detail=0x06feb490)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 4 name 'ASUN'
+parse_namestring: 4 op 14 '_DSM'
+parse_namestring: 4 name '_SUN'
+parse_namestring: 4 op 14 '_EJ0'
+parse_namestring: 3 device 'S68'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feb460 (detail=0x06feb430)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 4 name 'ASUN'
+parse_namestring: 4 op 14 '_DSM'
+parse_namestring: 4 name '_SUN'
+parse_namestring: 4 op 14 '_EJ0'
+parse_namestring: 3 device 'S70'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feb400 (detail=0x06feb3d0)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 4 name 'ASUN'
+parse_namestring: 4 op 14 '_DSM'
+parse_namestring: 4 name '_SUN'
+parse_namestring: 4 op 14 '_EJ0'
+parse_namestring: 3 device 'S78'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feb3a0 (detail=0x06feb370)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 4 name 'ASUN'
+parse_namestring: 4 op 14 '_DSM'
+parse_namestring: 4 name '_SUN'
+parse_namestring: 4 op 14 '_EJ0'
+parse_namestring: 3 device 'S80'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feb340 (detail=0x06feb310)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 4 name 'ASUN'
+parse_namestring: 4 op 14 '_DSM'
+parse_namestring: 4 name '_SUN'
+parse_namestring: 4 op 14 '_EJ0'
+parse_namestring: 3 device 'S88'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feb2e0 (detail=0x06feb2b0)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 4 name 'ASUN'
+parse_namestring: 4 op 14 '_DSM'
+parse_namestring: 4 name '_SUN'
+parse_namestring: 4 op 14 '_EJ0'
+parse_namestring: 3 device 'S90'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feb280 (detail=0x06feb250)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 4 name 'ASUN'
+parse_namestring: 4 op 14 '_DSM'
+parse_namestring: 4 name '_SUN'
+parse_namestring: 4 op 14 '_EJ0'
+parse_namestring: 3 device 'S98'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feb220 (detail=0x06feb1f0)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 4 name 'ASUN'
+parse_namestring: 4 op 14 '_DSM'
+parse_namestring: 4 name '_SUN'
+parse_namestring: 4 op 14 '_EJ0'
+parse_namestring: 3 device 'SA0'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feb1c0 (detail=0x06feb190)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 4 name 'ASUN'
+parse_namestring: 4 op 14 '_DSM'
+parse_namestring: 4 name '_SUN'
+parse_namestring: 4 op 14 '_EJ0'
+parse_namestring: 3 device 'SA8'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feb160 (detail=0x06feb130)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 4 name 'ASUN'
+parse_namestring: 4 op 14 '_DSM'
+parse_namestring: 4 name '_SUN'
+parse_namestring: 4 op 14 '_EJ0'
+parse_namestring: 3 device 'SB0'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feb100 (detail=0x06feb0d0)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 4 name 'ASUN'
+parse_namestring: 4 op 14 '_DSM'
+parse_namestring: 4 name '_SUN'
+parse_namestring: 4 op 14 '_EJ0'
+parse_namestring: 3 device 'SB8'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feb0a0 (detail=0x06feb070)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 4 name 'ASUN'
+parse_namestring: 4 op 14 '_DSM'
+parse_namestring: 4 name '_SUN'
+parse_namestring: 4 op 14 '_EJ0'
+parse_namestring: 3 device 'SC0'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feb040 (detail=0x06feb010)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 4 name 'ASUN'
+parse_namestring: 4 op 14 '_DSM'
+parse_namestring: 4 name '_SUN'
+parse_namestring: 4 op 14 '_EJ0'
+parse_namestring: 3 device 'SC8'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feafe0 (detail=0x06feaf30)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 4 name 'ASUN'
+parse_namestring: 4 op 14 '_DSM'
+parse_namestring: 4 name '_SUN'
+parse_namestring: 4 op 14 '_EJ0'
+parse_namestring: 3 device 'SD0'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feaf00 (detail=0x06feaed0)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 4 name 'ASUN'
+parse_namestring: 4 op 14 '_DSM'
+parse_namestring: 4 name '_SUN'
+parse_namestring: 4 op 14 '_EJ0'
+parse_namestring: 3 device 'SD8'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feaea0 (detail=0x06feae70)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 4 name 'ASUN'
+parse_namestring: 4 op 14 '_DSM'
+parse_namestring: 4 name '_SUN'
+parse_namestring: 4 op 14 '_EJ0'
+parse_namestring: 3 device 'SE0'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feae40 (detail=0x06feae10)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 4 name 'ASUN'
+parse_namestring: 4 op 14 '_DSM'
+parse_namestring: 4 name '_SUN'
+parse_namestring: 4 op 14 '_EJ0'
+parse_namestring: 3 device 'SE8'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6feade0 (detail=0x06feadb0)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 4 name 'ASUN'
+parse_namestring: 4 op 14 '_DSM'
+parse_namestring: 4 name '_SUN'
+parse_namestring: 4 op 14 '_EJ0'
+parse_namestring: 3 device 'SF0'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6fead80 (detail=0x06fead50)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 4 name 'ASUN'
+parse_namestring: 4 op 14 '_DSM'
+parse_namestring: 4 name '_SUN'
+parse_namestring: 4 op 14 '_EJ0'
+parse_namestring: 3 device 'SF8'
+phys_alloc zone=0x06fffe78 size=40 align=10 ret=6fead20 (detail=0x06feacf0)
+parse_namestring: 4 name '_ADR'
+parse_namestring: 4 name 'ASUN'
+parse_namestring: 4 op 14 '_DSM'
+parse_namestring: 4 name '_SUN'
+parse_namestring: 4 op 14 '_EJ0'
+parse_namestring: 3 op 14 'DVNT'
+parse_namestring: 1 scope '\_SB.PCI0'
+parse_namestring: 2 op 14 'PCNT'
+parse_namestring: 1 scope '_GPE'
+parse_namestring: 2 op 14 '_E01'
+init timer
+rsdp=0x000f4b30
+rsdt=0x07fe2328
+xsdt=0x00000000
+no table 324d5054 found
+rsdp=0x000f4b30
+rsdt=0x07fe2328
+xsdt=0x00000000
+no table 41504354 found
+Scan for VGA option rom
+Attempting to init PCI bdf 00:02.0 (vd 1234:1111)
+Attempting to map option rom on dev 00:02.0
+Option rom sizing returned febe0000 ffff0000
+Inspecting possible rom at 0xfebe0000 (vd=1234:1111 bdf=00:02.0)
+Copying option rom (size 36352) from 0xfebe0000 to 0x000c0000
+Checking rom 0x000c0000 (sig aa55 size 71)
+Running option rom at c000:0003
+pmm call arg1=0
+pmm00: length=20 handle=ffffffff flags=9
+phys_alloc zone=0x06fffe88 size=512 align=10 ret=e8d90 (detail=0x06feacc0)
+Turning on vga text mode console
+inSeaBIOS beta 0.1init usb
+init floppy drives
+phys_alloc zone=0x06fffe80 size=44 align=10 ret=f4b00 (detail=0x06feac90)
+phys_alloc zone=0x06fffe78 size=80 align=10 ret=6feac40 (detail=0x06feac10)
+Searching bootorder for: /pci@i0cf8/isa@1/fdc@03f0/floppy@0
+phys_alloc zone=0x06fffe78 size=24 align=10 ret=6feafc0 (detail=0x06feabe0)
+Registering bootable: Floppy [drive A] (type:1 prio:102 data:f4b00)
+init hard drives
+phys_alloc zone=0x06fffe80 size=20 align=10 ret=f4ae0 (detail=0x06feabb0)
+ATA controller 1 at 1f0/3f4/0 (irq 14 dev 9)
+phys_alloc zone=0x06fffe78 size=4096 align=1000 ret=6fe9000 (detail=0x06feab80)
+/06fe9000\ Start thread
+|06fe9000| powerup iobase=1f0 st=0
+|06fe9000| powerup iobase=1f0 st=0
+|06fe9000| ata_detect ata0-0: sc=0 sn=0 dh=0
+|06fe9000| powerup iobase=1f0 st=0
+|06fe9000| powerup iobase=1f0 st=0
+|06fe9000| ata_detect ata0-1: sc=0 sn=0 dh=0
+\06fe9000/ End thread
+phys_free 6fe9000 (detail=0x06feab80)
+All threads complete.
+phys_alloc zone=0x06fffe80 size=20 align=10 ret=f4ac0 (detail=0x06feab80)
+ATA controller 2 at 170/374/0 (irq 15 dev 9)
+phys_alloc zone=0x06fffe78 size=4096 align=1000 ret=6fe9000 (detail=0x06feab50)
+/06fe9000\ Start thread
+|06fe9000| powerup iobase=170 st=50
+|06fe9000| powerup iobase=170 st=50
+|06fe9000| ata_detect ata1-0: sc=55 sn=aa dh=a0
+|06fe9000| ata_reset drive=0x06fe9db8
+Searching bootorder for: HALT
+init virtio-blk
+init virtio-scsi
+init lsi53c895a
+init esp
+init megasas
+init pvscsi
+init MPT
+init lpt
+Found 1 lpt ports
+init serial
+Found 1 serial ports
+|06fe9000| ata_reset exit status=0
+|06fe9000| phys_alloc zone=0x06fffe80 size=52 align=10 ret=f4a80 (detail=0x06feab20)
+|06fe9000| phys_alloc zone=0x06fffe78 size=80 align=10 ret=6feaad0 (detail=0x06feaaa0)
+|06fe9000| DVD/CD [ata1-0: QEMU DVD-ROM ATAPI-4 DVD/CD]
+|06fe9000| Searching bootorder for: /pci@i0cf8/*@1,1/drive@1/disk@0
+|06fe9000| Searching bios-geometry for: /pci@i0cf8/*@1,1/drive@1/disk@0
+|06fe9000| scsi_is_ready (drive=0x000f4a80)
+|06fe9000| Device reports MEDIUM NOT PRESENT - 2 tries left
+|06fe9000| Device reports MEDIUM NOT PRESENT - 1 tries left
+|06fe9000| Device reports MEDIUM NOT PRESENT - 0 tries left
+|06fe9000| phys_alloc zone=0x06fffe78 size=24 align=10 ret=6feaa80 (detail=0x06feaa50)
+|06fe9000| Registering bootable: DVD/CD [ata1-0: QEMU DVD-ROM ATAPI-4 DVD/CD] (type:3 prio:103 data:f4a80)
+|06fe9000| ata_detect resetresult=0000
+|06fe9000| powerup iobase=170 st=50
+|06fe9000| powerup iobase=170 st=0
+|06fe9000| ata_detect ata1-1: sc=55 sn=aa dh=b0
+|06fe9000| send_cmd : DRQ not set (status 00)
+\06fe9000/ End thread
+phys_free 6fe9000 (detail=0x06feab50)
+All threads complete.
+Scan for option roms
+Attempting to init PCI bdf 00:00.0 (vd 8086:1237)
+Attempting to map option rom on dev 00:00.0
+Option rom sizing returned 0 0
+Attempting to init PCI bdf 00:01.0 (vd 8086:7000)
+Attempting to map option rom on dev 00:01.0
+Option rom sizing returned 0 0
+Attempting to init PCI bdf 00:01.1 (vd 8086:7010)
+Attempting to map option rom on dev 00:01.1
+Option rom sizing returned 0 0
+Attempting to init PCI bdf 00:01.3 (vd 8086:7113)
+Attempting to map option rom on dev 00:01.3
+Option rom sizing returned 0 0
+Attempting to init PCI bdf 00:03.0 (vd 8086:100e)
+Attempting to map option rom on dev 00:03.0
+Option rom sizing returned feb80000 fffc0000
+Inspecting possible rom at 0xfeb80000 (vd=8086:100e bdf=00:03.0)
+Copying option rom (size 68608) from 0xfeb80000 to 0x000c9000
+Checking rom 0x000c9000 (sig aa55 size 134)
+Running option rom at c900:0003
+pmm call arg1=1
+pmm01: handle=18ae1000
+pmm call arg1=0
+pmm00: length=1100 handle=18ae1000 flags=2
+phys_alloc zone=0x06fffe78 size=69632 align=10 ret=6fd3150 (detail=0x06feab50)
+pmm call arg1=1
+pmm01: handle=18ae200a
+pmm call arg1=0
+pmm00: length=a000 handle=18ae200a flags=2
+phys_alloc zone=0x06fffe78 size=655360 align=10 ret=6f33150 (detail=0x06feaa20)
+Checking rom 0x000ca000 (sig aa55 size 18)
+Checking rom 0x000c9000 (sig aa55 size 7)
+Searching bootorder for: /pci@i0cf8/*@3
+phys_alloc zone=0x06fffe78 size=24 align=10 ret=6feaa00 (detail=0x06fea9d0)
+Registering bootable: iPXE (PCI 00:03.0) (type:128 prio:9999 data:c9000385)
+Checking rom 0x000ca000 (sig aa55 size 18)
+Searching bootorder for: /rom@genroms/kvmvapic.bin
+phys_alloc zone=0x06fffe78 size=24 align=10 ret=6fea9b0 (detail=0x06fea980)
+Registering bootable: Legacy option rom (type:129 prio:101 data:ca000003)
+Searching bootorder for: HALT
+Running option rom at ca00:0003
+Mapping floppy drive 0x000f4b00
+Mapping cd drive 0x000f4a80
+phys_alloc zone=0x06fffe88 size=2048 align=10 ret=e8590 (detail=0x06fea950)
+phys_alloc zone=0x06fffe80 size=44 align=10 ret=f4a50 (detail=0x06fea920)
+finalize PMM
+malloc finalize
+Add to e820 map: 0009fc00 00000400 2
+Space available for UMB: cc800-e8000, f4680-f4a50
+Add to e820 map: 07000000 00fe0000 1
+Returned 16646144 bytes of ZoneHigh
+e820 map has 7 items:
+  0: 0000000000000000 - 000000000009fc00 = 1 RAM
+  1: 000000000009fc00 - 00000000000a0000 = 2 RESERVED
+  2: 00000000000f0000 - 0000000000100000 = 2 RESERVED
+  3: 0000000000100000 - 0000000007fe0000 = 1 RAM
+  4: 0000000007fe0000 - 0000000008000000 = 2 RESERVED
+  5: 00000000fffc0000 - 0000000100000000 = 2 RESERVED
+  6: 000000fd00000000 - 0000010000000000 = 2 RESERVED
+locking shadow ram
+Jump to int19
+enter handle_19:
+  NULL
+Booting from Hard Disk...
+invalid handle_legacy_disk:729:
+   a=00000201  b=00000000  c=00000001  d=00000080 ds=0000 es=07c0 ss=da00
+  si=00000000 di=00000000 bp=00000000 sp=0000f816 cs=f000 ip=e6ec  f=0202
+Boot failed: could not read the boot disk
+
+enter handle_18:
+  NULL
+Booting from Floppy...
+Floppy_drive_recal 0
+Floppy_enable_controller
+Floppy_media_sense on drive 0 found rate 0
+floppy error: 40 00 00 00 00 01 02
+invalid basic_access:158:
+   a=00000200  b=00000000  c=00000001  d=00000000 ds=0000 es=07c0 ss=da00
+  si=00000000 di=00000000 bp=00000000 sp=0000f816 cs=f000 ip=e6ec  f=0202
+Boot failed: could not read the boot disk
+
+enter handle_18:
+  NULL
+Booting from DVD/CD...
+scsi_is_ready (drive=0x000f4a80)
+Device reports MEDIUM NOT PRESENT - 2 tries left
+Device reports MEDIUM NOT PRESENT - 1 tries left
+Device reports MEDIUM NOT PRESENT - 0 tries left
+scsi_is_ready returned -1
+Boot failed: Could not read from CDROM (code 0003)
+enter handle_18:
+  NULL
+Booting from ROM...
+Booting from c900:0385
+unimplemented handle_1aXX:258:
+   a=0000564e  b=00000770  c=f815be5c  d=9c6c0188 ds=9cf0 es=9c6c ss=da00
+  si=00000000 di=0001db48 bp=0009eab8 sp=0000f816 cs=9c6c ip=0144  f=0006
+enter handle_18:
+  NULL
+No bootable device.
